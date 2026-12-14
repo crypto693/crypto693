@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 👋 GG
 
 <!--
 **crypto693/crypto693** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
